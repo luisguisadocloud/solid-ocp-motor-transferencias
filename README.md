@@ -9,9 +9,9 @@ El repo contrasta dos estados del mismo caso de uso:
 
 ## Stack
 
-- TypeScript 5.4
-- Jest + ts-jest para los tests
-- ESLint con `@typescript-eslint`
+- TypeScript 6
+- Jest 30 + ts-jest para los tests
+- ESLint 10 (flat config) con `typescript-eslint`
 - Node.js >= 24
 
 ## Cómo ejecutarlo
@@ -35,7 +35,7 @@ npm run test:after     # solo el caso "after" (con OCP aplicado)
 
 ```bash
 npm run build    # tsc --noEmit (solo verifica tipos, no emite JS)
-npm run lint     # eslint sobre before/, after/ y tests/
+npm run lint     # eslint sobre todo src/
 ```
 
 ## Estructura
